@@ -34,8 +34,17 @@
              static-body></a-box>
 
       <!-- Left & Right Hands -->
-      <a-entity id="leftHand" hand-tracking-controls="hand: left;" hand-tracking-grab-controls="hand: left; color=""></a-entity>
-      <a-entity id="rightHand" hand-tracking-controls="hand: right;" hand-tracking-grab-controls="hand: right;" color=""></a-entity>
+      <a-entity 
+        id="leftHand" 
+        hand-tracking-controls="hand: left; modelStyle: mesh; modelColor: #360505;"
+        hand-tracking-grab-controls="hand: left;">
+      </a-entity>
+      
+      <a-entity 
+        id="rightHand" 
+        hand-tracking-controls="hand: right; modelStyle: mesh; modelColor: #aafffb;"
+        hand-tracking-grab-controls="hand: right;">
+      </a-entity>
 
       <!-- Grabbable Physics Props: Must be MOVABLE and affected by gravity -->
       <a-box 
@@ -56,7 +65,7 @@
 
       <a-cylinder 
         position="0.25 1.4 -0.45" 
-        radius="0.045" height="0.14" 
+        radius="0.045" height="0.2" 
         color="#2a9d8f"
         obb-collider grabbable hold-physics
         dynamic-body="mass: 0.8;">
